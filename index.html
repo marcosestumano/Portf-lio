@@ -3,136 +3,126 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Marcos Vinícius — Portfólio</title>
+  <title>Marcos Vinícius, desenvolvedor web</title>
+  <meta name="description" content="Portfólio de Marcos Vinícius, desenvolvedor web. Aplicações publicadas com Supabase, Next.js, PWAs e deploy na Vercel." />
+  <meta property="og:title" content="Marcos Vinícius, desenvolvedor web" />
+  <meta property="og:description" content="Aplicações publicadas com Supabase, Next.js, PWAs e deploy na Vercel." />
+  <meta property="og:image" content="img/cto-finder.webp" />
+  <meta name="theme-color" content="#dfdedb" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..600&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <div class="grid-bg"></div>
-  <div class="noise"></div>
+  <a class="skip" href="#projetos">Pular para os projetos</a>
 
-  <div class="content">
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="wordmark" href="#inicio">Marcos Vinícius</a>
+      <nav class="top__nav" aria-label="Seções">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#stack">Stack</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn--small" id="nav-email" href="#contato">Enviar e-mail</a>
+    </div>
+  </header>
 
-    <nav>
-      <div class="nav-inner">
-        <span class="nav-logo">MV<span style="color:var(--accent-2);">.</span></span>
-        <div class="nav-links">
-          <a href="#sobre">Sobre</a>
-          <a href="#projetos">Projetos</a>
-          <a href="#skills">Skills</a>
-          <a href="#ferramentas">Ferramentas</a>
-          <a href="#contato">Contato</a>
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="hero__note">Desenvolvedor web no Brasil</p>
+          <h1 class="hero__title">Marcos Vinícius, desenvolvedor front&#8209;end</h1>
+          <p class="hero__lead">
+            Faço aplicações web do login ao deploy: autenticação com Google e Supabase,
+            mapas, PWAs instaláveis e publicação na Vercel.
+            <span id="hero-count"></span>
+          </p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn" id="hero-email">Enviar e-mail</a>
+            <a href="#projetos" class="btn btn--quiet">Ver projetos</a>
+          </div>
         </div>
-      </div>
-    </nav>
 
-    <section id="hero">
-      <div>
-        <h1 class="hero-title">
-          Olá, sou<br/>
-          <span class="gradient">Marcos Vinícius</span>
-        </h1>
-        <p class="hero-sub">
-          Desenvolvedor Web apaixonado por criar experiências digitais com código limpo,
-          interfaces bonitas e soluções que fazem a diferença.
-        </p>
-        <div class="hero-btns">
-          <a href="#projetos" class="btn-primary">Ver projetos</a>
-          <a href="#contato"  class="btn-secondary">Entrar em contato</a>
-        </div>
+        <figure class="hero__visual" id="hero-visual">
+          <!-- preenchido pelo script.js com o primeiro projeto em destaque -->
+        </figure>
       </div>
     </section>
 
-    <hr class="divider" />
+    <section class="section" id="projetos">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="section__title">Projetos publicados</h2>
+          <p class="section__sub">Cada um está no ar ou tem o código aberto no GitHub. Os três primeiros são os que mais uso e mantenho.</p>
+        </header>
+        <div class="featured" id="featured-container"></div>
+      </div>
+    </section>
 
-    <section id="sobre">
-      <div class="about-grid">
-        <div class="about-text">
-          <div class="section-label">// sobre mim</div>
-          <h2 class="section-title">Quem sou eu</h2>
-          
+    <section class="section" id="outros">
+      <div class="wrap">
+        <h2 class="section__title subhead">Outros projetos</h2>
+        <div class="others" id="projects-container"></div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="sobre">
+      <div class="wrap about">
+        <h2 class="section__title">Sobre mim</h2>
+        <div class="about__text">
           <p>
-            Sou desenvolvedor web com foco em construir produtos digitais completos — do design ao deploy.
-            Gosto de trabalhar com tecnologias modernas e de transformar ideias em soluções reais.
+            Aprendi a programar sozinho, do zero, construindo projetos. Quero entender como cada
+            parte funciona, do banco de dados à tela, e não só copiar o que funciona.
           </p>
           <p>
-            Busco constantemente aprender novas ferramentas, contribuir para projetos que impactam
-            pessoas e crescer como profissional de tecnologia.
+            Hoje faço aplicações completas: dados e login no Supabase, interface em React e Next.js,
+            publicação na Vercel. Trabalho em campo com redes de fibra óptica, e foi de um problema
+            desse trabalho que nasceu o CTO Finder.
           </p>
         </div>
-        <div class="about-stats">
-          <div class="stat-card">
-            <div class="stat-num" id="proj-count">0</div>
-            <div class="stat-label">Projetos no portfólio</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">2+</div>
-            <div class="stat-label">Anos aprendendo</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">∞</div>
-            <div class="stat-label">Curiosidade</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">01</div>
-            <div class="stat-label">Dev comprometido</div>
-          </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 class="section__title">Stack e ferramentas</h2>
+          <p class="section__sub">O que uso para escrever, guardar dados, autenticar e publicar os projetos acima.</p>
+        </header>
+        <div class="stack">
+          <dl class="stack__list" id="skills-container"></dl>
+          <ul class="tools" id="tools-container"></ul>
         </div>
       </div>
     </section>
 
-    <hr class="divider" />
-
-    <section id="projetos">
-      <div class="section-label">// projetos</div>
-      <h2 class="section-title">O que eu construí</h2>
-      <p class="section-sub">Projetos pessoais e de estudo — cada um representa um aprendizado.</p>
-      <div class="projects-grid" id="projects-container"></div>
-    </section>
-
-    <hr class="divider" />
-
-    <section id="skills">
-      <div class="section-label">// habilidades</div>
-      <h2 class="section-title">Stack & Ferramentas</h2>
-      <p class="section-sub">Tecnologias que uso no dia a dia e estou aprendendo.</p>
-      <div class="skills-grid" id="skills-container"></div>
-    </section>
-
-    <hr class="divider" />
-
-    <section id="ferramentas">
-      <div class="section-label">// ferramentas</div>
-      <h2 class="section-title">Ferramentas & Serviços</h2>
-      <p class="section-sub">Plataformas e serviços que integrei nos meus projetos ao longo do tempo.</p>
-      <div class="tools-grid" id="tools-container"></div>
-    </section>
-
-    <hr class="divider" />
-
-    <section id="contato">
-      <div class="contact-card">
-        <div class="section-label" style="margin-bottom:12px;">// contato</div>
-        <h2 class="contact-title">Vamos conversar?</h2>
-        <p class="contact-sub">
-          Aberto a oportunidades, freelas e colaborações.<br/>
-          Me manda uma mensagem!
-        </p>
-        <div class="contact-links" id="contact-links"></div>
+    <section class="section section--ink" id="contato">
+      <div class="wrap contact">
+        <h2 class="section__title">Contato</h2>
+        <p class="contact__sub">Aberto a vagas de desenvolvedor front-end, freelas e projetos em parceria.</p>
+        <a class="contact__email" id="contact-email" href="#">e-mail</a>
+        <div class="contact__actions"><a class="btn" id="close-email" href="#contato">Enviar e-mail</a></div>
+        <ul class="contact__links" id="contact-links"></ul>
       </div>
     </section>
 
-    <footer>
-      <span>Feito com ❤️ por Marcos Vinícius</span>
-    </footer>
+  </main>
 
-  </div>
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <span id="foot-line">Marcos Vinícius</span>
+      <span>Telas capturadas dos próprios projetos. Nomes e logos de ferramentas pertencem aos seus donos.</span>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>

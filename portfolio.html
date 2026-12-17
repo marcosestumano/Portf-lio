@@ -42,12 +42,10 @@
       min-height: 100vh;
     }
 
-    /* Scrollbar */
     ::-webkit-scrollbar { width: 6px; }
     ::-webkit-scrollbar-track { background: var(--bg); }
     ::-webkit-scrollbar-thumb { background: var(--border-accent); border-radius: 3px; }
 
-    /* Grid background */
     .grid-bg {
       position: fixed; inset: 0; z-index: 0; pointer-events: none;
       background-image:
@@ -63,7 +61,6 @@
 
     .content { position: relative; z-index: 1; }
 
-    /* NAV */
     nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       border-bottom: 1px solid var(--border);
@@ -88,10 +85,8 @@
     }
     .nav-links a:hover { color: var(--text); background: rgba(255,255,255,0.05); }
 
-    /* SECTIONS */
     section { max-width: 1100px; margin: 0 auto; padding: 96px 24px; }
 
-    /* HERO */
     #hero {
       padding-top: 160px; padding-bottom: 96px;
       display: grid; align-items: center; min-height: 100vh;
@@ -145,7 +140,6 @@
     }
     .btn-secondary:hover { color: var(--text); border-color: var(--text-subtle); background: rgba(255,255,255,0.03); }
 
-    /* SECTION HEADER */
     .section-label {
       font-family: 'JetBrains Mono', monospace;
       font-size: 12px; color: var(--accent-2); letter-spacing: 2px;
@@ -159,13 +153,11 @@
       font-size: 16px; color: var(--text-muted); margin-bottom: 60px;
     }
 
-    /* DIVIDER */
     .divider {
       border: none; border-top: 1px solid var(--border);
       margin: 0;
     }
 
-    /* ABOUT */
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
     .about-text p { color: var(--text-muted); line-height: 1.8; margin-bottom: 16px; }
     .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -182,7 +174,6 @@
     }
     .stat-label { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
 
-    /* PROJECTS */
     .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
     .project-card {
       background: var(--bg-card); border: 1px solid var(--border);
@@ -241,7 +232,6 @@
     .status-archived { background: rgba(161,161,170,0.1); color: var(--text-subtle); border: 1px solid var(--border); }
     .status-archived .status-dot { background: var(--text-subtle); }
 
-    /* SKILLS */
     .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
     .skill-cat {
       background: var(--bg-card); border: 1px solid var(--border);
@@ -261,7 +251,6 @@
     }
     .skill-pill:hover { color: var(--text); border-color: var(--border-accent); }
 
-    /* CONTACT */
     .contact-card {
       background: var(--bg-card); border: 1px solid var(--border);
       border-radius: 20px; padding: 56px;
@@ -285,13 +274,11 @@
     .contact-link-em { background: rgba(109,40,217,0.1); color: #a78bfa; border: 1px solid rgba(109,40,217,0.3); }
     .contact-link-em:hover { background: rgba(109,40,217,0.18); }
 
-    /* FOOTER */
     footer {
       border-top: 1px solid var(--border); text-align: center;
       padding: 32px 24px; color: var(--text-subtle); font-size: 13px;
     }
 
-    /* RESPONSIVE */
     @media (max-width: 768px) {
       .about-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
@@ -305,7 +292,6 @@
 
 <div class="content">
 
-  <!-- NAV -->
   <nav>
     <div class="nav-inner">
       <span class="nav-logo">MV<span style="color:var(--accent-2);">.</span></span>
@@ -318,7 +304,6 @@
     </div>
   </nav>
 
-  <!-- HERO -->
   <section id="hero">
     <div>
       <div class="hero-badge">
@@ -341,7 +326,6 @@
 
   <hr class="divider" />
 
-  <!-- SOBRE -->
   <section id="sobre">
     <div class="about-grid">
       <div class="about-text">
@@ -353,7 +337,6 @@
         <p>
           Busco constantemente aprender novas ferramentas, contribuir para projetos que impactam pessoas e crescer como profissional de tecnologia.
         </p>
-        <!-- ✏️ EDITE: atualize sua bio aqui -->
       </div>
       <div class="about-stats">
         <div class="stat-card">
@@ -378,7 +361,6 @@
 
   <hr class="divider" />
 
-  <!-- PROJETOS -->
   <section id="projetos">
     <div class="section-label">// projetos</div>
     <h2 class="section-title">O que eu construí</h2>
@@ -388,7 +370,6 @@
 
   <hr class="divider" />
 
-  <!-- SKILLS -->
   <section id="skills">
     <div class="section-label">// habilidades</div>
     <h2 class="section-title">Stack & Ferramentas</h2>
@@ -398,7 +379,6 @@
 
   <hr class="divider" />
 
-  <!-- CONTATO -->
   <section id="contato">
     <div class="contact-card">
       <div class="section-label" style="margin-bottom:12px;">// contato</div>
@@ -416,36 +396,17 @@
 
 <script type="text/babel">
 
-/* ============================================================
-   ✏️ EDITE AQUI — Seus dados pessoais
-   ============================================================ */
+
 const CONFIG = {
   nome: "Marcos Vinícius",
   titulo: "Desenvolvedor Web",
   bio: "Apaixonado por criar soluções digitais com código limpo e interfaces bonitas.",
 
-  // Seus links de contato (deixe vazio "" para ocultar)
-  github: "https://github.com/",          // ← coloque seu usuário
-  linkedin: "https://linkedin.com/in/",   // ← coloque seu perfil
+  github: "https://github.com/",     
+  linkedin: "https://linkedin.com/in/",   
   email: "marcosviniciiusz77@gmail.com",
 };
 
-/* ============================================================
-   ✏️ EDITE AQUI — Adicione seus projetos
-   ============================================================
-
-   Para adicionar um projeto, copie o bloco abaixo e preencha:
-
-   {
-     titulo: "Nome do Projeto",
-     descricao: "O que o projeto faz em 1-2 frases.",
-     emoji: "🚀",          // ícone do projeto
-     tags: ["React", "Node.js", "MongoDB"],   // tecnologias usadas
-     status: "live",        // "live" | "dev" | "archived"
-     github: "https://github.com/usuario/repo",   // ou "" para omitir
-     demo: "https://projeto.vercel.app",           // ou "" para omitir
-   },
-   ============================================================ */
 const PROJECTS = [
   {
     titulo: "Meu primeiro projeto",
@@ -456,21 +417,9 @@ const PROJECTS = [
     github: "",
     demo: "",
   },
-  // ← ADICIONE MAIS PROJETOS AQUI ↓
-  // {
-  //   titulo: "Outro Projeto",
-  //   descricao: "Descrição do projeto.",
-  //   emoji: "🛠️",
-  //   tags: ["React", "Tailwind"],
-  //   status: "dev",
-  //   github: "",
-  //   demo: "",
-  // },
+
 ];
 
-/* ============================================================
-   ✏️ EDITE AQUI — Suas habilidades
-   ============================================================ */
 const SKILLS = [
   {
     categoria: "Frontend",
@@ -492,12 +441,9 @@ const SKILLS = [
     cor: "#f59e0b",
     itens: ["Git", "GitHub", "VS Code", "Figma"],
   },
-  // ← ADICIONE MAIS CATEGORIAS AQUI
 ];
 
-/* ============================================================
-   Renderização — não precisa editar abaixo
-   ============================================================ */
+
 
 function renderProjects() {
   const container = document.getElementById("projects-container");
